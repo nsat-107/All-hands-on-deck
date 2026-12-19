@@ -4,7 +4,6 @@ IPTV APK Static Analysis Script
 ================================
 Validates claims from:
   "All Hands on Deck! Understanding the End-to-End Lifecycle of Illicit IPTV Services"
-  (CCS '26)
 
 Maps directly to the paper's vulnerability taxonomy:
   - Table 3: Consolidated Vulnerability Summary (CWE-based)
@@ -2586,7 +2585,7 @@ def generate_excel_report(all_results, xlsx_path, summary_keys):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="IPTV APK Static Analysis — validates CCS'26 paper claims"
+        description="IPTV APK Static Analysis — validates paper claims"
     )
     parser.add_argument(
         "--folder",
